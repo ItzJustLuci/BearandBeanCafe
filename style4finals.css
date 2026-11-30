@@ -1,0 +1,482 @@
+
+/* BEAN & BEAR CAFE */
+
+/* GENERAL (LIKE ALL OF THEM)*/
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --cream: #f7f1e8;
+    --paper: #fffdf9;
+    --brown: #4b3025;
+    --brown2: #76513d;
+    --sage: #7b866a;
+    --ink: #2b241f;
+    --muted: #796f66;
+    --line: #e7ddd1;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+
+body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "DM Sans", sans-serif;
+    line-height: 1.65;
+}
+
+img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: var(--cream);
+}
+
+.logo {
+    color: var(--brown);
+    width: 100px;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav li {
+    display: flex;
+    gap: 25px;
+}
+
+nav a:hover {
+    color: var(--sage);
+}
+
+/* HERO */
+.hero_container {
+    min-height: 550px;
+
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    text-align: left;
+
+    background-image: url(hero-cafe.jpg);
+    background-position: center;
+    background-size: cover;
+    padding: 40px;
+}
+
+.hero_content h1 {
+    font-size: 45px;
+    color: var(--brown);
+}
+
+.hero_content p {
+    color: var(--muted);
+    margin-top: 0px;
+}
+
+/* PRODUCTS */
+.products_container {
+    padding: 60px 8%;
+}
+
+.products_content {
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* PRODUCT DIVIDERS */
+.products_section {
+    padding: 35px 0;
+    margin-bottom: 30px;
+    border-bottom: 2px solid var(--line);
+}
+
+.products_section h3{
+    color: var(--brown);
+    margin-bottom: 25px;
+    font-size: 25px;
+    text-align: left;
+}
+
+/* PRODUCT GRID */
+.products_drinks,
+.products_cakes,
+.products_others {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
+    margin-bottom: 0;
+}
+
+/* PRODUCT IMAGES */
+.drinks,
+.cakes,
+.others {
+    background: var(--cream);
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    transition: 0.3s;
+}
+
+.drinks img,
+.cakes img,
+.others img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+/* PRODUCT DETAILS */
+.product_info {
+    padding: 15px;
+    text-align: left;
+}
+
+.product_info h4 {
+    color: var(--brown);
+    font-size: 18px;
+}
+
+.product_info p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* PRODUCT HOVER */
+
+.drinks:hover,
+.cakes:hover,
+.others:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* ADD TO CART BUTTONS */
+.cart_button {
+    display: block;
+    background-color: var(--brown);
+    color: var(--cream);
+    border: none;
+    border-radius: 8px;
+    padding: 8px 15px;
+    font-family: "Doppio One", sans-serif;
+    font-size: 13px;
+}
+
+.cart_button :hover {
+    background-color: var(--sage);
+    color: white;
+}
+
+/* ORDER BUTTON */
+.orderbutton {
+    text-align: center;
+    padding-bottom: 50px;
+}
+
+/* CONTACT PAGE TALAGA*/
+.contact_container {
+    background: var(--cream);
+    padding: 50px 8%;
+    text-align: center;
+    color: var(--brown);
+}
+
+
+/* CONTACT PAGE */
+
+.contact_container {
+    background: var(--cream);
+    padding: 90px 8%;
+    text-align: center;
+    min-height: 80vh;
+}
+
+.contact_info {
+    max-width: 750px;
+    margin: 0 auto 55px;
+}
+
+.contact_subtitle {
+    color: var(--sage);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 10px;
+}
+
+.contact_info h1 {
+    font-family: "Doppio One", sans-serif;
+    font-size: clamp(55px, 9vw, 100px);
+    color: var(--brown);
+    font-weight: bold;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.contact_description {
+    color: var(--muted);
+    font-size: 17px;
+}
+
+/* CONTACT CARDS */
+
+.contact_cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.contact_card {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 15px;
+    padding: 35px 20px;
+    transition: 0.3s ease;
+}
+
+.contact_card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(75, 48, 37, 0.12);
+    border-color: var(--sage);
+}
+
+.contact_card h3 {
+    color: var(--brown);
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.contact_card p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.contact_card a {
+    display: block;
+    color: var(--brown2);
+    font-weight: bold;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.contact_card a:hover {
+    color: var(--sage);
+    text-decoration: underline;
+}
+
+/* BEAR DOODLE WE GOT */
+
+.bear_doodle {
+    margin: 60px auto 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.bear_doodle img {
+    width: 280px;
+    height: 230px;
+    object-fit: contain;
+    transition: 0.3s ease;
+}
+
+.bear_doodle img:hover {
+    transform: translateY(-5px);
+}
+
+
+
+
+/* FAQ PAGE */
+
+.FAQ_info {
+    background: var(--cream);
+    padding: 60px 8%;
+    min-height: 75vh;
+}
+
+.FAQ_card {
+    background: var(--paper);
+    padding: 25px 30px;
+    margin: 20px auto;
+    max-width: 850px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.FAQ_card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.FAQ_card h2 {
+    color: var(--brown);
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.FAQ_card p {
+    color: var(--muted);
+    font-size: 16px;
+    margin-bottom: 0;
+}
+
+.morequestions{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    padding: 50px 8%;
+    background: var(--cream);
+}
+
+.morequestions h1{
+    color: var(--brown);
+}
+
+.questionbuttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.questionbuttons button {
+    width: 120px;
+    padding: 10px 15px;
+    background-color: var(--brown);
+    color: var(--cream);
+    border: none;
+    border-radius: 8px;
+}
+
+/* BEAR DOODLE AGAIN */
+
+.bear_doodle {
+    margin: 60px auto 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.bear_doodle img {
+    width: 280px;
+    height: 230px;
+    object-fit: contain;
+    transition: 0.3s ease;
+}
+
+.bear_doodle img:hover {
+    transform: translateY(-5px);
+}
+
+
+/* PRODUCTS PAAAAAAAAAAAGE*/
+.products_container {
+    padding: 60px 8%;
+}
+
+.products_content {
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* PRODUCT DIVIDERS */
+.products_section {
+    padding: 35px 0;
+    margin-bottom: 30px;
+    border-bottom: 2px solid var(--line);
+}
+
+.products_section h3{
+    color: var(--brown);
+    margin-bottom: 25px;
+    font-size: 25px;
+    text-align: left;
+}
+
+/* PRODUCT GRID */
+.products_drinks,
+.products_cakes,
+.products_others {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
+    margin-bottom: 0;
+}
+
+/* PRODUCT IMAGES */
+.drinks,
+.cakes,
+.others {
+    background: var(--cream);
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    transition: 0.3s;
+}
+
+.drinks img,
+.cakes img,
+.others img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+/* PRODUCT DETAILS */
+.product_info {
+    padding: 15px;
+    text-align: left;
+}
+
+.product_info h4 {
+    color: var(--brown);
+    font-size: 18px;
+}
+
+.product_info p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* PRODUCT HOVER */
+
+.drinks:hover,
+.cakes:hover,
+.others:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
